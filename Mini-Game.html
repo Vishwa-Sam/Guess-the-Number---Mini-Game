@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The Game Begins 😄</title>
+    <link rel="icon" href="https://cdn2.iconfinder.com/data/icons/icontober/64/Inkcontober_Choper_Shy-64.png">
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="mini-game.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Guess the Number</h1>
+        <input type="Number" id="guessnumber" placeholder="Enter a number 1-10">
+
+        <div>
+            <button onclick="check()" class="button1">Check</button>
+            <button onclick="reset()" class="button2">Reset</button>
+        </div>
+
+        <p id="result">You are Right/Wrong</p>
+        <p id="score">Score:10</p>
+
+    </div>
+
+    <script src="mini-game.js"></script>
+
+</body>
+
+</html>
